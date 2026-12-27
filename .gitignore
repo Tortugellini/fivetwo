@@ -1,5 +1,6 @@
 __pycache__
 .fivetwo
+dist
 build
 notebooks
 plots
