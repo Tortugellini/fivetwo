@@ -13,11 +13,10 @@ dependencies = [
   "numpy",
   "ipykernel",
   "pandas",
-  "matplotlib"
+  "matplotlib",
+  "plotly"
 ]
-
-[tool.setuptools]
-package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+include = ["fivetwo*"]
