@@ -9,7 +9,7 @@ __creation_date__ = "2024-06-14"
 import numpy as np
 import random
 
-from fivetwo.deck import Deck
+from fivetwo.cards.deck import Deck
 
 from typing import Callable
 
