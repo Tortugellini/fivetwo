@@ -14,7 +14,8 @@ dependencies = [
   "ipykernel",
   "pandas",
   "matplotlib",
-  "plotly"
+  "plotly",
+  "networkx"
 ]
 
 [tool.setuptools.packages.find]
